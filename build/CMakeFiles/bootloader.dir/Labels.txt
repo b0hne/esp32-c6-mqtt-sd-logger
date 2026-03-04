@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/CMakeFiles/bootloader
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/CMakeFiles/bootloader.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/CMakeFiles/bootloader-complete.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/b0hne/ESP-IDF/ESP32-C6-LCD-1.47-Test/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
